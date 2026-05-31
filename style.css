@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 600px;
+    width: 50rem;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    background-color: #53e690;
+    border: 15px solid black;
+    border-radius: 50px;
+}
+
+h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    text-align: center;
+}
+
+#count{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 60px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+}
+
+main > button{
+    height: 100px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 50px;
+    background-color: #e2f10b;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+}
+
+button:hover{
+    background-color: #919cdb;
+    color: #e2f10b;
+}
+
+#btnPlus{
+    position: absolute;
+    top: 29rem;
+    left: 10px;
+}
+
+#btnMinus{
+    position: absolute;
+    top: 29rem;
+    left: 14rem;
+}
+
+#btnReset{
+    position: absolute;
+    top: 29rem;
+    left: 27rem;
+}
+
+#btnSave{
+    position: absolute;
+    top: 22rem;
+    left: 10px;
+}
+
+#btnLoad{
+    position: absolute;
+    top: 15rem;
+    left: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:hover{
+    color: rgb(0, 119, 255);
+}
+
+#p1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    position: relative;
+    left: 50rem;
+    top: 15rem;
+}
